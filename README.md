@@ -8,8 +8,6 @@ In-memory hybrid search fusing BM25 and cosine vector rankings with reciprocal r
 
 ## Problem
 
-## Problem
-
 Keyword search misses paraphrases and vector search misses exact terms such as identifiers or
 error codes, so retrieval for small RAG prototypes, internal tools and tests often needs both.
 The usual answer is a search server or a vector database plus a separate BM25 library and
@@ -29,8 +27,6 @@ uv add trysac-hybrid-search-lite
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
-
-## Usage
 
 ## Usage
 
