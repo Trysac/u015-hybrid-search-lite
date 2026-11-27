@@ -1,7 +1,6 @@
 # hybrid-search-lite
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-hybrid-search-lite)](https://pypi.org/project/trysac-hybrid-search-lite/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-hybrid-search-lite)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u015-hybrid-search-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u015-hybrid-search-lite/actions/workflows/ci.yml)
 
 In-memory hybrid search fusing BM25 and cosine vector rankings with reciprocal rank fusion, metadata filters and pickle-free SQLite persistence
@@ -20,10 +19,12 @@ thread-safe.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-hybrid-search-lite
+pip install "git+https://github.com/Trysac/u015-hybrid-search-lite"
 # or
-uv add trysac-hybrid-search-lite
+uv add "git+https://github.com/Trysac/u015-hybrid-search-lite"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
